@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jether Studio | Sam Okafor — Senior Full-Stack Engineer</title>
+  <meta name="description" content="Sam Okafor is a senior full-stack engineer building fast, accessible web products with TypeScript, Go and Postgres. Experience, projects, skills and open-source work.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Sam Okafor — Senior Full-Stack Engineer">
+  <meta property="og:description" content="Experience, projects, skills and open-source work of a senior full-stack engineer.">
+  <meta property="og:image" content="assets/img/og.svg">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='32' y='42' font-family='monospace' font-size='28' font-weight='700' text-anchor='middle' fill='%2334d399'%3E%3E_%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    /* Apply saved theme before paint to avoid a flash */
+    (function () {
+      var d = document.documentElement; d.classList.add('js');
+      try { var t = localStorage.getItem('zt-dev-theme'); if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t); } catch (e) {}
+    })();
+  </script>
+  <script src="assets/js/main.js" defer></script>
+  <!-- Jether Studio customization: mint + matte charcoal theme. -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#top"><span class="logo-prompt" aria-hidden="true">~/</span><span data-zt="brandName">sam.okafor</span></a>
+      <nav id="nav-menu" class="nav-menu" aria-label="Primary">
+        <ul>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#open-source">Open source</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch colour theme" title="Toggle light/dark">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+        </button>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu"><span class="sr-only">Menu</span><span class="bars" aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero container">
+      <div class="hero-copy">
+        <p class="print-name" aria-hidden="true">Sam Okafor</p>
+        <p class="status"><span class="pulse" aria-hidden="true"></span> Open to senior &amp; staff roles · Remote (EU / UK)</p>
+        <h1 data-zt="heading">I build fast, accessible web products — and the systems behind them.</h1>
+        <p class="lead">Senior full-stack engineer with 9 years of experience shipping TypeScript, Go and Postgres at scale. Currently leading the payments platform team at Ledgerline.</p>
+        <div class="hero-cta">
+          <!-- Replace resume.pdf with your own PDF in this folder (or link to a hosted copy). -->
+          <a class="btn btn-primary" href="resume.pdf" download>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+            Download résumé
+          </a>
+          <button class="btn btn-ghost print-btn" type="button">Print this CV</button>
+        </div>
+        <ul class="contact-inline" role="list">
+          <li><a href="mailto:sam@example.com">sam@example.com</a></li>
+          <li><a href="#">github.com/samokafor</a></li>
+          <li><a href="#">linkedin.com/in/samokafor</a></li>
+          <li>Manchester, UK</li>
+        </ul>
+      </div>
+
+      <div class="terminal" role="img" aria-label="Terminal window introducing Sam: whoami returns Sam Okafor, senior full-stack engineer; stack lists TypeScript, React, Node, Go, Postgres, AWS">
+        <div class="term-bar" aria-hidden="true"><span></span><span></span><span></span><em>zsh — sam@portfolio</em></div>
+        <pre class="term-body" aria-hidden="true"><code><span class="p">$</span> whoami
+<span class="o">Sam Okafor — senior full-stack engineer</span>
+<span class="p">$</span> cat stack.json
+<span class="o">{
+  <span class="k">"frontend"</span>: [<span class="s">"TypeScript"</span>, <span class="s">"React"</span>, <span class="s">"Next.js"</span>],
+  <span class="k">"backend"</span>:  [<span class="s">"Node"</span>, <span class="s">"Go"</span>, <span class="s">"Postgres"</span>],
+  <span class="k">"infra"</span>:    [<span class="s">"AWS"</span>, <span class="s">"Terraform"</span>, <span class="s">"Docker"</span>]
+}</span>
+<span class="p">$</span> uptime --career
+<span class="o">9 years, 4 companies, 0 regrets</span>
+<span class="p">$</span> <span class="cursor"></span></code></pre>
+      </div>
+    </section>
+
+    <section class="section container summary" aria-labelledby="summary-title">
+      <h2 id="summary-title" class="section-label"><span>01</span> Summary</h2>
+      <div class="summary-grid">
+        <p class="summary-text">I care about the unglamorous things that make software feel great: sub-second page loads, clear error states, schemas that don’t need a migration every month, and code a new teammate can understand on day one. I’ve led teams of up to eight, mentored eleven engineers into senior roles, and I still enjoy a good profiling session.</p>
+        <dl class="kpis">
+          <div><dt>Years shipping</dt><dd>9</dd></div>
+          <div><dt>p95 latency cut</dt><dd>-62%</dd></div>
+          <div><dt>Engineers mentored</dt><dd>11</dd></div>
+          <div><dt>OSS stars</dt><dd>4.8k</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="experience" class="section container" aria-labelledby="exp-title">
+      <h2 id="exp-title" class="section-label"><span>02</span> Experience</h2>
+      <ol class="timeline">
+        <li class="job">
+          <div class="job-when"><time datetime="2023-02">Feb 2023</time> — Present</div>
+          <div class="job-body">
+            <h3>Staff Engineer, Payments Platform <span class="at">@ Ledgerline</span></h3>
+            <p>Lead a team of six building the ledger and payouts services that move £1.2bn a year for 40k small businesses.</p>
+            <ul>
+              <li>Designed an idempotent, event-sourced ledger in Go and Postgres; reconciliation incidents dropped from 14 to 1 per quarter.</li>
+              <li>Cut checkout p95 latency from 820 ms to 310 ms by moving pricing to an edge cache and trimming 140 kB of JavaScript.</li>
+              <li>Introduced RFC-driven design reviews and on-call runbooks adopted by four other teams.</li>
+            </ul>
+            <ul class="tags" role="list"><li>Go</li><li>Postgres</li><li>Kafka</li><li>TypeScript</li><li>AWS</li></ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="job-when"><time datetime="2020-05">May 2020</time> — Jan 2023</div>
+          <div class="job-body">
+            <h3>Senior Frontend Engineer <span class="at">@ Brightpath Health</span></h3>
+            <p>Owned the patient booking web app used by 2M people a month across the NHS and private clinics.</p>
+            <ul>
+              <li>Rebuilt booking flow in React and TypeScript with WCAG 2.1 AA compliance; completion rate rose 23%.</li>
+              <li>Created a design system of 60+ components with visual regression tests and a documented token pipeline.</li>
+            </ul>
+            <ul class="tags" role="list"><li>React</li><li>TypeScript</li><li>Storybook</li><li>Playwright</li></ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="job-when"><time datetime="2017-09">Sep 2017</time> — Apr 2020</div>
+          <div class="job-body">
+            <h3>Full-Stack Developer <span class="at">@ Tidewater Studio</span></h3>
+            <p>Agency work for retail, media and non-profit clients — twenty-plus launches in three years.</p>
+            <ul>
+              <li>Built a headless commerce starter in Node and GraphQL that became the studio’s default stack.</li>
+              <li>Ran performance audits that took three client sites from failing to passing Core Web Vitals.</li>
+            </ul>
+            <ul class="tags" role="list"><li>Node.js</li><li>GraphQL</li><li>Vue</li><li>Redis</li></ul>
+          </div>
+        </li>
+        <li class="job">
+          <div class="job-when"><time datetime="2016-07">Jul 2016</time> — Aug 2017</div>
+          <div class="job-body">
+            <h3>Junior Developer <span class="at">@ Northgate Digital</span></h3>
+            <p>Maintained PHP and jQuery sites, wrote my first tests, and learned to love code review.</p>
+            <ul class="tags" role="list"><li>PHP</li><li>MySQL</li><li>JavaScript</li></ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="projects" class="section container" aria-labelledby="proj-title">
+      <h2 id="proj-title" class="section-label"><span>03</span> Selected projects</h2>
+      <div class="projects">
+        <article class="project">
+          <div class="project-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h12"/></svg><a href="#" class="project-link" aria-label="Source code for queuekit">Source ↗</a></div>
+          <h3>queuekit</h3>
+          <p>A tiny, dependency-free job queue for Postgres with retries, priorities and a live dashboard. Used in production by 300+ teams.</p>
+          <ul class="tags" role="list"><li>Go</li><li>Postgres</li><li>HTMX</li></ul>
+        </article>
+        <article class="project">
+          <div class="project-top"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg><a href="#" class="project-link" aria-label="Live demo of Tempo">Live ↗</a></div>
+          <h3>Tempo</h3>
+          <p>A calm, keyboard-first time tracker that syncs offline-first across devices using CRDTs. 12k monthly users.</p>
+          <ul class="tags" role="list"><li>TypeScript</li><li>React</li><li>IndexedDB</li><li>Yjs</li></ul>
+        </article>
+        <article class="project">
+          <div class="project-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><a href="#" class="project-link" aria-label="Write-up for perfbudget">Write-up ↗</a></div>
+          <h3>perfbudget</h3>
+          <p>A CI action that fails pull requests when bundle size or Lighthouse scores regress past a budget you set.</p>
+          <ul class="tags" role="list"><li>Node.js</li><li>GitHub Actions</li><li>Lighthouse</li></ul>
+        </article>
+        <article class="project">
+          <div class="project-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/></svg><a href="#" class="project-link" aria-label="Source code for schemadrift">Source ↗</a></div>
+          <h3>schemadrift</h3>
+          <p>Detects drift between your ORM models and the live database, then writes the migration for you.</p>
+          <ul class="tags" role="list"><li>Rust</li><li>Postgres</li><li>CLI</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section container" aria-labelledby="skills-title">
+      <h2 id="skills-title" class="section-label"><span>04</span> Skills</h2>
+      <div class="skills">
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul role="list">
+            <li><span>TypeScript</span><meter min="0" max="5" value="5" aria-label="TypeScript: expert">5/5</meter></li>
+            <li><span>Go</span><meter min="0" max="5" value="4.5" aria-label="Go: advanced">4.5/5</meter></li>
+            <li><span>SQL</span><meter min="0" max="5" value="4.5" aria-label="SQL: advanced">4.5/5</meter></li>
+            <li><span>Rust</span><meter min="0" max="5" value="3" aria-label="Rust: intermediate">3/5</meter></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Frontend</h3>
+          <ul class="tags" role="list"><li>React</li><li>Next.js</li><li>Accessibility</li><li>Web performance</li><li>CSS architecture</li><li>Design systems</li><li>Playwright</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Backend &amp; data</h3>
+          <ul class="tags" role="list"><li>Node.js</li><li>Postgres</li><li>Kafka</li><li>Redis</li><li>Event sourcing</li><li>gRPC</li><li>REST &amp; GraphQL</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Infra &amp; practice</h3>
+          <ul class="tags" role="list"><li>AWS</li><li>Terraform</li><li>Docker</li><li>OpenTelemetry</li><li>CI/CD</li><li>Incident response</li><li>Mentoring</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="open-source" class="section container" aria-labelledby="oss-title">
+      <h2 id="oss-title" class="section-label"><span>05</span> Open source</h2>
+      <div class="oss">
+        <dl class="oss-stats">
+          <div><dt>GitHub stars</dt><dd>4,812</dd></div>
+          <div><dt>Merged PRs</dt><dd>386</dd></div>
+          <div><dt>Packages maintained</dt><dd>7</dd></div>
+          <div><dt>Weekly downloads</dt><dd>92k</dd></div>
+        </dl>
+        <figure class="heatmap-card">
+          <figcaption><strong>1,204 contributions</strong> in the last year</figcaption>
+          <div class="heatmap" aria-hidden="true"></div>
+          <div class="heat-legend" aria-hidden="true">Less <i class="l0"></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> More</div>
+        </figure>
+        <ul class="contribs" role="list">
+          <li><strong>Core contributor</strong> to a popular Postgres driver for Node — connection pooling rewrite.</li>
+          <li><strong>Maintainer</strong> of queuekit and perfbudget.</li>
+          <li><strong>Speaker</strong> at two community conferences on ledger design and web performance.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section container" aria-labelledby="edu-title">
+      <h2 id="edu-title" class="section-label"><span>06</span> Education &amp; certifications</h2>
+      <ul class="edu" role="list">
+        <li><strong>BSc Computer Science, First Class</strong><span>University of Leeds · 2012 – 2016</span></li>
+        <li><strong>AWS Certified Solutions Architect — Professional</strong><span>2024</span></li>
+        <li><strong>Languages</strong><span>English (native), Yoruba (fluent), French (conversational)</span></li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section container contact" aria-labelledby="contact-title">
+      <div class="contact-card">
+        <h2 id="contact-title">Let’s build something reliable.</h2>
+        <p>I reply to every message within two working days. Recruiters welcome — please include the salary range.</p>
+        <!-- To make this form work: set action to your Formspree endpoint (https://formspree.io/f/xxxx)
+             or add data-netlify="true" and name="contact" when hosting on Netlify. -->
+        <form class="form" action="#" method="post" data-demo-form>
+          <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="4" required></textarea></div>
+          <div class="full form-foot"><button class="btn btn-primary" type="submit">Send message</button><p class="form-status" role="status" aria-live="polite"></p></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 <span data-zt="brandName">sam.okafor</span> · Built with plain HTML &amp; CSS.</p>
+      <p class="mono">Last updated <time datetime="2026-09">Sep 2026</time></p>
+    </div>
+  </footer>
+</body>
+</html>

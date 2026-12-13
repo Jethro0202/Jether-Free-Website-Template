@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jether Studio | Iris Moreau — Essays on craft, code and calm</title>
+  <meta name="description" content="A personal blog by Iris Moreau: slow, practical essays on writing CSS, building small websites, attention and the craft of doing things well.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Iris Moreau — Essays on craft, code and calm">
+  <meta property="og:description" content="A personal blog by Iris Moreau: slow, practical essays on writing CSS, building small websites, attention and the craft of doing things well.">
+  <meta property="og:image" content="assets/img/cover-1.svg">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23c2542f'/%3E%3Ctext x='32' y='45' font-family='Georgia' font-size='38' font-style='italic' text-anchor='middle' fill='%23fffaf2'%3Ei%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="RSS" href="#">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    (function () {
+      var d = document.documentElement; d.classList.add('js');
+      try { var t = localStorage.getItem('zt-blog-theme'); if (t === 'light' || t === 'dark') d.setAttribute('data-theme', t); } catch (e) {}
+    })();
+  </script>
+  <script src="assets/js/main.js" defer></script>
+  <!-- Jether Studio customization: mint + matte charcoal theme. -->
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">i</span><span data-zt="brandName">Iris Moreau</span></a>
+      <nav id="nav-menu" class="nav-menu" aria-label="Primary"><ul><li><a href="index.html" aria-current="page">Writing</a></li><li><a href="index.html#topics">Topics</a></li><li><a href="about.html">About</a></li><li><a href="index.html#newsletter">Newsletter</a></li></ul></nav>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode">
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+        </button>
+        <button class="icon-btn nav-toggle" aria-expanded="false" aria-controls="nav-menu"><span class="sr-only">Menu</span><span class="bars" aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="intro container">
+      <p class="eyebrow">A personal blog · since 2019</p>
+      <h1 data-zt="heading">Essays on craft, code and a <em>calmer</em> way to work.</h1>
+      <p class="intro-lead">I’m Iris, a front-end developer and writer. Every other Thursday I publish one careful essay about building small things well — on the web and off it.</p>
+    </section>
+
+    <section class="container featured-wrap" aria-labelledby="featured-title">
+      <h2 id="featured-title" class="sr-only">Featured post</h2>
+      <article class="featured">
+        <a class="featured-media" href="post.html" tabindex="-1" aria-hidden="true"><img src="assets/img/cover-2.svg" alt="" width="1200" height="675"></a>
+        <div class="featured-body">
+          <p class="label">Featured essay</p>
+          <h3><a href="post.html">Writing CSS that ages well</a></h3>
+          <p>Nine habits that keep a stylesheet readable five years and three redesigns later. Specificity budgets, naming that survives redesigns, and why I stopped fighting the cascade.</p>
+          <div class="byline">
+            <img src="assets/img/author.svg" alt="" width="40" height="40">
+            <div><strong>Iris Moreau</strong><span><time datetime="2026-03-12">Mar 12, 2026</time> · 3 min read</span></div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <div class="container home-grid">
+      <section id="posts" aria-labelledby="posts-title">
+        <div class="list-head">
+          <h2 id="posts-title">Latest writing</h2>
+          <p class="filter-status" role="status" aria-live="polite"></p>
+        </div>
+        <ol class="post-list" role="list">
+          <li class="post-row" data-tags="productivity">
+          <article>
+            <a class="post-link" href="post.html">
+              <div class="post-row-meta"><time datetime="2026-02-27">Feb 27, 2026</time><span aria-hidden="true">·</span><span>6 min read</span></div>
+              <h3>How I plan a week with one index card</h3>
+              <p>A paper-first planning ritual that takes ten minutes on Sunday and survives chaotic weeks.</p>
+            </a>
+            <ul class="chips" role="list" aria-label="Tags"><li>Productivity</li></ul>
+          </article>
+        </li><li class="post-row" data-tags="attention life">
+          <article>
+            <a class="post-link" href="post.html">
+              <div class="post-row-meta"><time datetime="2026-02-03">Feb 03, 2026</time><span aria-hidden="true">·</span><span>7 min read</span></div>
+              <h3>Notes from a month without notifications</h3>
+              <p>What happened to my attention, my inbox and my friendships when every badge went quiet.</p>
+            </a>
+            <ul class="chips" role="list" aria-label="Tags"><li>Attention</li><li>Life</li></ul>
+          </article>
+        </li><li class="post-row" data-tags="reading">
+          <article>
+            <a class="post-link" href="post.html">
+              <div class="post-row-meta"><time datetime="2026-01-18">Jan 18, 2026</time><span aria-hidden="true">·</span><span>5 min read</span></div>
+              <h3>Reading more by reading less</h3>
+              <p>Why I stopped finishing books out of guilt and started a “two-chapter rule” instead.</p>
+            </a>
+            <ul class="chips" role="list" aria-label="Tags"><li>Reading</li></ul>
+          </article>
+        </li><li class="post-row" data-tags="code web">
+          <article>
+            <a class="post-link" href="post.html">
+              <div class="post-row-meta"><time datetime="2025-12-29">Dec 29, 2025</time><span aria-hidden="true">·</span><span>11 min read</span></div>
+              <h3>A tiny static site in forty lines</h3>
+              <p>Build, template and deploy a personal site with nothing but a shell script and HTML.</p>
+            </a>
+            <ul class="chips" role="list" aria-label="Tags"><li>Code</li><li>Web</li></ul>
+          </article>
+        </li><li class="post-row" data-tags="code craft">
+          <article>
+            <a class="post-link" href="post.html">
+              <div class="post-row-meta"><time datetime="2025-12-04">Dec 04, 2025</time><span aria-hidden="true">·</span><span>8 min read</span></div>
+              <h3>The quiet joy of boring technology</h3>
+              <p>Side projects don’t need the newest stack. They need to still run when you come back in a year.</p>
+            </a>
+            <ul class="chips" role="list" aria-label="Tags"><li>Code</li><li>Craft</li></ul>
+          </article>
+        </li>
+        </ol>
+        <a class="more-link" href="#">Browse the archive (48 essays) →</a>
+      </section>
+
+      <aside class="sidebar">
+        <section id="topics" class="side-card" aria-labelledby="topics-title">
+          <h2 id="topics-title">Topics</h2>
+          <ul class="topics" role="list"><li><a class="topic" href="index.html?tag=attention#posts" data-tag="attention">Attention <span>1</span></a></li><li><a class="topic" href="index.html?tag=css#posts" data-tag="css">CSS <span>1</span></a></li><li><a class="topic" href="index.html?tag=code#posts" data-tag="code">Code <span>2</span></a></li><li><a class="topic" href="index.html?tag=craft#posts" data-tag="craft">Craft <span>2</span></a></li><li><a class="topic" href="index.html?tag=life#posts" data-tag="life">Life <span>1</span></a></li><li><a class="topic" href="index.html?tag=productivity#posts" data-tag="productivity">Productivity <span>1</span></a></li><li><a class="topic" href="index.html?tag=reading#posts" data-tag="reading">Reading <span>1</span></a></li><li><a class="topic" href="index.html?tag=web#posts" data-tag="web">Web <span>1</span></a></li></ul>
+        </section>
+        <section class="side-card" aria-labelledby="pop-title">
+          <h2 id="pop-title">Most read</h2>
+          <ol class="popular">
+            <li><a href="post.html">The quiet joy of boring technology</a></li>
+            <li><a href="post.html">Writing CSS that ages well</a></li>
+            <li><a href="post.html">How I plan a week with one index card</a></li>
+          </ol>
+        </section>
+      </aside>
+    </div>
+
+    <section id="newsletter" class="container newsletter" aria-labelledby="nl-title">
+      <div class="nl-copy">
+        <h2 id="nl-title">One thoughtful email, every other Thursday.</h2>
+        <p>New essays, a short reading list and the occasional unfinished idea. Join 6,400 readers. No tracking, unsubscribe any time.</p>
+      </div>
+      <!-- To collect subscribers: point action at your newsletter provider (Buttondown, ConvertKit, etc.)
+           or Formspree / Netlify Forms (add data-netlify="true" and name="newsletter"). -->
+      <form class="nl-form" action="#" method="post" data-demo-form>
+        <label for="nl-email" class="sr-only">Email address</label>
+        <input id="nl-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <button class="btn" type="submit">Subscribe</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a class="logo" href="index.html"><span class="logo-mark" aria-hidden="true">i</span><span data-zt="brandName">Iris Moreau</span></a>
+        <p>Essays and notes on building small things carefully. Written slowly in Lyon.</p>
+      </div>
+      <ul class="footer-links" role="list">
+        <li><a href="index.html">Writing</a></li><li><a href="about.html">About</a></li><li><a href="#">RSS</a></li><li><a href="#">Mastodon</a></li><li><a href="mailto:iris@example.com">Email</a></li>
+      </ul>
+    </div>
+    <div class="container footer-base"><p>© 2026 <span data-zt="brandName">Iris Moreau</span>. Words licensed CC BY-NC 4.0.</p><a href="#main">Back to top ↑</a></div>
+  </footer>
+</body>
+</html>
